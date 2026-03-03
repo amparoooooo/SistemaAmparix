@@ -61,5 +61,10 @@ namespace Amparix
         {
 
         }
+
+        private void startWindowsToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
